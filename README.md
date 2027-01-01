@@ -1,6 +1,6 @@
 # Hieu Nguyen
 
-Data quality & eval engineer. 12 years in production IT and Python automation; now focused on Vietnamese speech QA, leakage audits, and small eval tools.
+Data quality & eval engineer. 12+ years in production IT and Python automation; now focused on Vietnamese speech QA, leakage audits, and small eval tools.
 
 - **ORCID:** [0009-0002-1370-0658](https://orcid.org/0009-0002-1370-0658)
 - **Hugging Face:** [huggingface.co/cetha](https://huggingface.co/cetha)
